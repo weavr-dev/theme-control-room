@@ -3,10 +3,10 @@
   "id": "control-room",
   "name": {"en": "Control room", "tr": "Kontrol odası"},
   "about": {
-    "en": "For many agents at once: a line of numbers below, the board at the side.",
-    "tr": "Aynı anda çok ajan için: altta sayılar, yanda pano."
+    "en": "Almost black with green, with a place for two mods that you install as well: Status line at the bottom and Agent board at the side.",
+    "tr": "Neredeyse siyah ve yeşil. Ayrıca kuracağın iki mod için yeri var: altta Durum çizgisi, yanda Ajan panosu."
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "weavr-dev",
   "look": "dark",
   "colours": {
